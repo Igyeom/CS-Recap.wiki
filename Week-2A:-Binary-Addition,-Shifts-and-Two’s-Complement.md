@@ -1,2 +1,5 @@
 # Script Error
 While writing the script for the walkthrough example of binary addition (without overflow), I misread the place values and made an error. I have attempted to recover from this error while animating, but it's still very sloppy. Sincere apologies for that. If you have any questions about this part or anything else, I'm accepting issues on this repo, or DMs on both [Instagram](https://instagram.com/ianparkbruh) and Discord (handle: `ians.site`)
+
+# Styling Error
+Around the end of the aforementioned example, the final answer (highlighted in blue) has a random space in between. This is most likely because I use the space key as a hotkey for toggling playback in my editing software. Therefore, I may have pressed it while focused on the textbox. This is really triggering me, but since I've already posted it, I guess it'll have to do.

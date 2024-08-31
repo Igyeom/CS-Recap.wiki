@@ -1,0 +1,2 @@
+# Script Error
+While writing the script for the walkthrough example of binary addition (without overflow), I misread the place values and made an error. I have attempted to recover from this error while animating, but it's still very sloppy. Sincere apologies for that. If you have any questions about this part or anything else, I'm accepting issues on this repo, or DMs on both [Instagram](https://instagram.com/ianparkbruh) and Discord (handle: `ians.site`)
